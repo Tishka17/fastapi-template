@@ -14,7 +14,7 @@ class Stub:
     And then you can declare how to create it:
     `app.dependency_overrides[Interactor] = some_real_factory`
 
-    """
+    """ 
 
     def __init__(self, dependency: Callable, **kwargs):
         self._dependency = dependency

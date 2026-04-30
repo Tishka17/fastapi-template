@@ -25,7 +25,7 @@ def add_users(
         user_id=user_id,
     )
 
-
+ 
 @users_router.get("/alternative")
 def add_users_alternative(
         new_user: Annotated[NewUser, Depends(Stub(NewUser))],

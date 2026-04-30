@@ -12,5 +12,5 @@ user = Table(
     Column("id", Integer, primary_key=True),
     Column("name", String()),
 )
-
+ 
 mapper_registry.map_imperatively(User, user)

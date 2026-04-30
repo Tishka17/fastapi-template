@@ -6,7 +6,7 @@ from .routers import init_routers
 
 def create_app() -> FastAPI:
     app = FastAPI()
-    init_routers(app)
+    init_routers(app) 
     init_dependencies(app)
     return app
 

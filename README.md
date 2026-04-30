@@ -14,7 +14,7 @@ Apply migrations
 alembic upgrade head
 ```
 
-Run
+Run project
 
 ```bash
 uvicorn --factory app.main:create_app
