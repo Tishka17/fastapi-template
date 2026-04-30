@@ -5,3 +5,4 @@ from dataclasses import dataclass, field
 class User:
     id: int = field(init=False)
     name: str
+ 
