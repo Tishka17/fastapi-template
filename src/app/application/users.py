@@ -29,4 +29,4 @@ class NewUser:
         user = User(name=name)
         self.database.add_user(user)
         self.uow.commit()
-        return user.id
+        return user.id 
