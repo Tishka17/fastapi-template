@@ -33,7 +33,7 @@ def new_gateway(session: Session = Depends(Stub(Session))):
 
 
 def new_uow(session: Session = Depends(Stub(Session))):
-    return session
+    return session 
 
 
 def create_session_maker():
