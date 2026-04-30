@@ -16,4 +16,4 @@ class UoW(ABC):
 class DatabaseGateway(ABC):
     @abstractmethod
     def add_user(self, user: User) -> None:
-        raise NotImplementedError
+        raise NotImplementedError 
